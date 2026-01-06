@@ -1,0 +1,14 @@
+# Core dependencies
+streamlit>=1.31.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Excel file handling
+openpyxl>=3.1.0
+
+# Data visualization
+plotly>=5.18.0
+
+# Date and time handling (included in Python standard library, but listed for clarity)
+# datetime - built-in
+# time - built-in
